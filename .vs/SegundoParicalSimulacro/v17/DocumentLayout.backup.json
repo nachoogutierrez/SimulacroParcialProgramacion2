@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\interfaces\\ienviostrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\interfaces\\ienviostrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\services\\builders\\pedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\services\\builders\\pedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\services\\strategies\\enviostrategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\services\\strategies\\enviostrategies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\services\\observers\\pedidoobservers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\services\\observers\\pedidoobservers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\repository\\repositoriojson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\repository\\repositoriojson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|c:\\users\\lenovo\\source\\repos\\segundoparicalsimulacro\\segundoparicalsimulacro\\interfaces\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\interfaces\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|c:\\users\\lenovo\\source\\repos\\segundoparicalsimulacro\\segundoparicalsimulacro\\interfaces\\ipedidoobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\interfaces\\ipedidoobserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\interfaces\\ipedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\interfaces\\ipedidobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\segundoparicalsimulacro\\vistas\\pedidoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}|SegundoParicalSimulacro\\SegundoParicalSimulacro.csproj|solutionrelative:segundoparicalsimulacro\\vistas\\pedidoview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPedidoBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IPedidoBuilder.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Interfaces\\IPedidoBuilder.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IPedidoBuilder.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Interfaces\\IPedidoBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:17:06.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IRepositorio.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Interfaces\\IRepositorio.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IRepositorio.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Interfaces\\IRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:17:45.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPedidoObserver.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IPedidoObserver.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Interfaces\\IPedidoObserver.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IPedidoObserver.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Interfaces\\IPedidoObserver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T18:15:05.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Models\\Pedido.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Models\\Pedido.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:09:37.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Models\\Producto.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:09:27.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\Builders\\PedidoBuilder.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Services\\Builders\\PedidoBuilder.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\Builders\\PedidoBuilder.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Services\\Builders\\PedidoBuilder.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:12:55.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidoObservers.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\Observers\\PedidoObservers.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Services\\Observers\\PedidoObservers.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\Observers\\PedidoObservers.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Services\\Observers\\PedidoObservers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:15:00.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnvioStrategies.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\Strategies\\EnvioStrategies.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Services\\Strategies\\EnvioStrategies.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\Strategies\\EnvioStrategies.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Services\\Strategies\\EnvioStrategies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:14:16.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\PedidoService.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Services\\PedidoService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Services\\PedidoService.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Services\\PedidoService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:12:31.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Program.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Program.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:58:41.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEnvioStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IEnvioStrategy.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Interfaces\\IEnvioStrategy.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Interfaces\\IEnvioStrategy.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Interfaces\\IEnvioStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:17:36.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RepositorioJson.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Repository\\RepositorioJson.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Repository\\RepositorioJson.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Repository\\RepositorioJson.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Repository\\RepositorioJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:15:50.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:11:44.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PedidoView.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Vistas\\PedidoView.cs",
+              "RelativeDocumentMoniker": "SegundoParicalSimulacro\\Vistas\\PedidoView.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\SegundoParicalSimulacro\\SegundoParicalSimulacro\\Vistas\\PedidoView.cs",
+              "RelativeToolTip": "SegundoParicalSimulacro\\Vistas\\PedidoView.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T16:10:47.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SegundoParicalSimulacro", "SegundoParicalSimulacro\SegundoParicalSimulacro.csproj", "{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA20FBB0-65B2-45DC-BF2A-4CDF40FEBCD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {25412E38-F235-45B5-ABE8-6713E859EFB2}
+	EndGlobalSection
+EndGlobal
